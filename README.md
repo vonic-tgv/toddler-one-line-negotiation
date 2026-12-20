@@ -1,5 +1,7 @@
 # Toddler's One-Line Negotiation
 
+[![make.fun · u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65](https://make.fun/badge/u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65.svg)](https://make.fun/bounty/u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65) [![rank](https://make.fun/badge/u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65/vonic-tgv/toddler-one-line-negotiation/rank.svg)](https://make.fun/bounty/u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65) [![reward](https://make.fun/badge/u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65/vonic-tgv/toddler-one-line-negotiation/reward.svg)](https://make.fun/bounty/u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65)
+
 ## Submission
 
 Mom, I'll eat three broccoli trees if the last bite gets a standing ovation and dessert can attend as an honored guest.
